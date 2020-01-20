@@ -14,5 +14,5 @@ PWAs allow for features including push notification, home screen icon, full-scre
 A design strategy where you start sketching and prototyping the smallest screen first and work your way up to larger screens. Essentially, it’s about delivering the right user experience to the right device.
 
 ### Technical Challenges
-- Creating a Markov text generator that outputs convincing text
+- Configuring the  Markov text generator to output convincing text
 
