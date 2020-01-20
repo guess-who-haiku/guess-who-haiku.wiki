@@ -1,4 +1,4 @@
-# Guess Who Haiku | Project Proposal
+# Guess Who Haiku
 
 * [Background and Overview](https://github.com/segersalex/guess-who-haiku/wiki/Background-and-Overview)
 * [Functionality and MVP](https://github.com/segersalex/guess-who-haiku/wiki/Functionality-and-MVP)
