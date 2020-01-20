@@ -1,1 +1,1 @@
-Lorem ipsum
+# Functionality and MVP
