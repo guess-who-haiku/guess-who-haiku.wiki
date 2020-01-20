@@ -1,2 +1,4 @@
 # Functionality and MVP
-- User authentication
+
+User account creation and authentication
+
