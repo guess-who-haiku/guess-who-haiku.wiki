@@ -11,11 +11,13 @@
 * Backend design and setup
 * Markov Chain algorithm development
 
+
 ### Sarah Jiang
 
 * Database and backend design and setup
 * Markov Chain algorithm development
 * API configuration
+* Frontend design and setup
 
 ### Alex Segers
 
