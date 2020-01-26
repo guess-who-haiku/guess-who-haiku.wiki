@@ -15,4 +15,5 @@ A design strategy where you start sketching and prototyping the smallest screen 
 
 ### Technical Challenges
 - Configuring the  Markov text generator to output convincing text
-
+- Responsive and intuitive styling with `styled-components`
+- Finding an elegant frontend file architecture -- favored the "duck" react-redux file structure
