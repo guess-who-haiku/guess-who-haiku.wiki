@@ -40,12 +40,12 @@ PWAs allow for features including push notification, home screen icon, full-scre
 ### Mobile-First Design
 A design strategy where you start sketching and prototyping the smallest screen first and work your way up to larger screens. Essentially, it’s about delivering the right user experience to the right device.
 
-## Group Members and Work Breakdown
-
 ### Technical Challenges
 - Configuring the  Markov text generator to output convincing text
 - Responsive and intuitive styling with `styled-components`
 - Finding an elegant frontend file architecture - favored the "duck" react-redux file structure
+
+## Group Members and Work Breakdown
 
 ### Tatiana Faramarzi
 
